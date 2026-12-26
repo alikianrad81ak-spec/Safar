@@ -1,10 +1,10 @@
 # Safar: Pflanzen-Safari für Schulklassen
 
-[![Tests](https://github.com/alikianrad81ak-spec/safar/actions/workflows/safar.yml/badge.svg)](https://github.com/alikianrad81ak-spec/safar/actions/workflows/safar.yml)
+[![Tests](https://github.com/alikianrad81ak-spec/Safar/actions/workflows/safar.yml/badge.svg)](https://github.com/alikianrad81ak-spec/Safar/actions/workflows/safar.yml)
 
 Mit Safar entdecken Kinder der Klassen 3 und 4 beim Ausflug echte Pflanzen. Jedes Team folgt der Karte, sucht die Pflanze, scannt den QR-Code am Schild und beantwortet eine Frage, für die man genau hinschauen muss. Die Lehrkraft sieht alle Teams live auf dem Tablet und kann jederzeit helfen.
 
-**[App im Browser öffnen](https://alikianrad81ak-spec.github.io/safar/)**
+**[App im Browser öffnen](https://alikianrad81ak-spec.github.io/Safar/)**
 
 ![Handy der Kinder und Tablet der Lehrkraft nebeneinander](bilder/uebersicht.png)
 
@@ -20,7 +20,7 @@ Mit Safar entdecken Kinder der Klassen 3 und 4 beim Ausflug echte Pflanzen. Jede
 
 ## Ausprobieren
 
-1. [App öffnen](https://alikianrad81ak-spec.github.io/safar/) und auf **Testmodus** tippen.
+1. [App öffnen](https://alikianrad81ak-spec.github.io/Safar/) und auf **Testmodus** tippen.
 2. Unter „Alle Seiten“ jede Seite direkt ansehen oder mit ← und → blättern.
 3. Am Computer zeigt „Handy + Tablet“ beide Apps nebeneinander, live verbunden.
 
