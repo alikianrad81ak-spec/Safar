@@ -1,0 +1,16 @@
+# Schlüssel und Kennwörter gehören nie ins Repository
+*.jks
+*.keystore
+*.idsig
+key.txt
+KENNWORT*
+.env
+# Daten eines laufenden Ausflugs
+daten.json*
+# Gebautes
+android/out/
+android/assets/
+tests/ergebnis/
+__pycache__/
+node_modules/
+.DS_Store
